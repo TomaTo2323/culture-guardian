@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+
+# Big data files (exclude from GitHub)
+backend/data/rag_repository/
+backend/data/rag_repository/**
+CULTURE_GUARDIAN/log/
+CULTURE_GUARDIAN/log/**
+eval/results/
+eval/results/**
+
+# Model binaries
+*.pt
+*.bin
+*.pkl
+*.pickle
+*.sqlite3
+*.tfevents
+*.ckpt
+
+# Cache
+.cache/
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
